@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://centr-ochishenia.com/sitemap.xml
