@@ -168,7 +168,13 @@ html.nogl #stage .fb{display:block;top:calc(50% + 75px)}html.nogl #gl,html.nogl 
 @media (prefers-reduced-motion:reduce){#stage .cap{transition:none}}
 @media (max-width:640px){header.glass:has(>.mnav[style*="flex"]){flex-wrap:wrap!important}header.glass>.mnav{flex:0 0 100%;order:5;padding-top:8px}header.glass>.mnav a{display:block}}
 @media (max-width:640px){.card3d>div[style*="font-size:34px"]{font-size:clamp(20px,6.2vw,34px)!important;white-space:nowrap}}
-.pcard .pleaves{width:min(312px,102%);height:auto;top:-22px;filter:drop-shadow(0 12px 12px rgba(5,31,32,.4))}
+.pcard{isolation:auto}
+.pcard .pleaves{width:120%;height:auto;max-width:none;left:50%;top:150px;transform:translate(-50%,-93.75%);filter:drop-shadow(0 12px 12px rgba(5,31,32,.4))}
+@media(min-width:960px){.pcard .pleaves{width:calc(100% + 190px)}}
+.pcard .pslot{top:-92px;bottom:38px;left:4%;right:4%}
+#shop [style*="padding-top:40px"]{padding-top:86px!important}
+#shop [style*="padding-top:40px"]{row-gap:84px!important}
+html,body{overflow-x:clip}
 .pslot:has(.pimg:not([src^="data:"])){font-size:0;padding-bottom:0}
 .pimg{max-width:100%;width:auto;object-fit:contain;object-position:center bottom;display:block}
 .pimg[src^="data:"]{display:none}
@@ -451,8 +457,8 @@ html.nogl #stage .fb{display:block;top:calc(50% + 75px)}html.nogl #gl,html.nogl 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;padding-top:40px">
 
 <article class="pcard">
-<div class="pframe"><div data-picture-slot="" class="pslot">🍵<img class="pimg" src="/assets/p-fito.webp" alt="Fito Drink 1,5 л" style="height:88%" width="160" height="560"></div></div>
-<img class="pleaves" src="/assets/fern.webp" alt="" aria-hidden="true" width="680" height="381">
+<div class="pframe"><div data-picture-slot="" class="pslot">🍵<img class="pimg" src="/assets/p-fito.webp" alt="Fito Drink 1,5 л" style="height:90%" width="160" height="560"></div></div>
+<img class="pleaves" src="/assets/fern-1.webp" alt="" aria-hidden="true" width="720" height="461" loading="lazy" decoding="async">
 <div class="pinfo">
 <span style="align-self:flex-start;background:#E6EFE9;color:#051F20;border-radius:999px;padding:3px 10px;font-size:10px;font-weight:800;letter-spacing:.08em">ФИТО-ОТВАР</span>
 <h3 style="margin:2px 0 0;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;line-height:1.05">Fito Drink 1,5 л</h3>
@@ -467,7 +473,7 @@ html.nogl #stage .fb{display:block;top:calc(50% + 75px)}html.nogl #gl,html.nogl 
 
 <article class="pcard">
 <div class="pframe"><div data-picture-slot="" class="pslot">🫙<img class="pimg" src="/assets/p-fito.webp" alt="Fito Drink 3 л" style="height:100%" width="160" height="560"></div></div>
-<img class="pleaves" src="/assets/fern.webp" alt="" aria-hidden="true" width="680" height="381">
+<img class="pleaves" src="/assets/fern-2.webp" alt="" aria-hidden="true" width="720" height="461" loading="lazy" decoding="async">
 <div class="pinfo">
 <span style="align-self:flex-start;background:#E6EFE9;color:#051F20;border-radius:999px;padding:3px 10px;font-size:10px;font-weight:800;letter-spacing:.08em">ФИТО-ОТВАР</span>
 <h3 style="margin:2px 0 0;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;line-height:1.05">Fito Drink 3 л</h3>
@@ -481,8 +487,8 @@ html.nogl #stage .fb{display:block;top:calc(50% + 75px)}html.nogl #gl,html.nogl 
 </article>
 
 <article class="pcard">
-<div class="pframe"><div data-picture-slot="" class="pslot">💊</div></div>
-<img class="pleaves" src="/assets/fern.webp" alt="" aria-hidden="true" width="680" height="381">
+<div class="pframe"><div data-picture-slot="" class="pslot">💊<img class="pimg" src="/assets/p-gelmoks.webp" alt="Гельмокс" style="height:88%" width="311" height="560"></div></div>
+<img class="pleaves" src="/assets/fern-3.webp" alt="" aria-hidden="true" width="720" height="461" loading="lazy" decoding="async">
 <div class="pinfo">
 <span style="align-self:flex-start;background:#E6EFE9;color:#051F20;border-radius:999px;padding:3px 10px;font-size:10px;font-weight:800;letter-spacing:.08em">ПАЧКА · 60 ШТ</span>
 <h3 style="margin:2px 0 0;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;line-height:1.05">Гельмокс</h3>
@@ -497,7 +503,7 @@ html.nogl #stage .fb{display:block;top:calc(50% + 75px)}html.nogl #gl,html.nogl 
 
 <article class="pcard">
 <div class="pframe"><div data-picture-slot="" class="pslot">🧴<img class="pimg" src="/assets/p-malkham.webp" alt="Малхам" style="height:100%" width="221" height="560"></div></div>
-<img class="pleaves" src="/assets/fern.webp" alt="" aria-hidden="true" width="680" height="381">
+<img class="pleaves" src="/assets/fern-4.webp" alt="" aria-hidden="true" width="720" height="461" loading="lazy" decoding="async">
 <div class="pinfo">
 <span style="align-self:flex-start;background:#E6EFE9;color:#051F20;border-radius:999px;padding:3px 10px;font-size:10px;font-weight:800;letter-spacing:.08em">ДЛЯ ДЕТЕЙ И ВЗРОСЛЫХ</span>
 <h3 style="margin:2px 0 0;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;line-height:1.05">Малхам</h3>
@@ -749,7 +755,7 @@ html.nogl #stage .fb{display:block;top:calc(50% + 75px)}html.nogl #gl,html.nogl 
 <sc-for list="{{products}}" as="p" hint-placeholder-count="4">
 <article class="pcard">
 <div class="pframe"><div data-picture-slot class="pslot">{{p.icon}}<img class="pimg" src="{{p.img}}" alt="{{p.name}}" style="height:{{p.ih}}"></div></div>
-<img class="pleaves" src="/assets/fern.webp" alt="" aria-hidden="true" width="680" height="381">
+<img class="pleaves" src="{{p.fern}}" alt="" aria-hidden="true" width="720" height="461" loading="lazy" decoding="async">
 <div class="pinfo">
 <span style="align-self:flex-start;background:#E6EFE9;color:#051F20;border-radius:999px;padding:3px 10px;font-size:10px;font-weight:800;letter-spacing:.08em">{{p.tag}}</span>
 <h3 style="margin:2px 0 0;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;line-height:1.05">{{p.name}}</h3>
@@ -949,10 +955,10 @@ class Component extends DCLogic {
 
     const wa = (txt) => 'https://wa.me/77081767188?text=' + encodeURIComponent('Здравствуйте! Город: ' + this.state.sel + '. Хочу заказать: ' + txt);
     const products = [
-      { tag: 'ФИТО-ОТВАР', name: 'Fito Drink 1,5 л', price: '2 500 ₸', icon: '🍵', img: '/assets/p-fito.webp', ih: '88%', bullets: ['Натуральный травяной отвар', 'Входит в пакеты программ', 'Можно купить отдельно'], wa: wa('Fito Drink 1,5 л') },
-      { tag: 'ФИТО-ОТВАР', name: 'Fito Drink 3 л', price: '5 000 ₸', icon: '🫙', img: '/assets/p-fito.webp', ih: '100%', bullets: ['Натуральный травяной отвар', 'Большой объём', 'Можно купить отдельно'], wa: wa('Fito Drink 3 л') },
-      { tag: 'ПАЧКА · 60 ШТ', name: 'Гельмокс', price: t('24 000','30 000') + ' ₸ · штука 500 ₸', icon: '💊', img: 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==', ih: '0', bullets: ['Входит в пакет VIP', 'Можно купить поштучно', 'Приём — по назначению врача'], wa: wa('Гельмокс') },
-      { tag: 'ДЛЯ ДЕТЕЙ И ВЗРОСЛЫХ', name: 'Малхам', price: '3 500 ₸ / 7 000 ₸', icon: '🧴', img: '/assets/p-malkham.webp', ih: '100%', bullets: ['Детский — 100 мл', 'Взрослый — 330 мл', 'Курс 10 дней — 144 000 ₸'], wa: wa('Малхам') }
+      { tag: 'ФИТО-ОТВАР', name: 'Fito Drink 1,5 л', price: '2 500 ₸', icon: '🍵', img: '/assets/p-fito.webp', ih: '90%', fern: '/assets/fern-1.webp', bullets: ['Натуральный травяной отвар', 'Входит в пакеты программ', 'Можно купить отдельно'], wa: wa('Fito Drink 1,5 л') },
+      { tag: 'ФИТО-ОТВАР', name: 'Fito Drink 3 л', price: '5 000 ₸', icon: '🫙', img: '/assets/p-fito.webp', ih: '100%', fern: '/assets/fern-2.webp', bullets: ['Натуральный травяной отвар', 'Большой объём', 'Можно купить отдельно'], wa: wa('Fito Drink 3 л') },
+      { tag: 'ПАЧКА · 60 ШТ', name: 'Гельмокс', price: t('24 000','30 000') + ' ₸ · штука 500 ₸', icon: '💊', img: '/assets/p-gelmoks.webp', ih: '88%', fern: '/assets/fern-3.webp', bullets: ['Входит в пакет VIP', 'Можно купить поштучно', 'Приём — по назначению врача'], wa: wa('Гельмокс') },
+      { tag: 'ДЛЯ ДЕТЕЙ И ВЗРОСЛЫХ', name: 'Малхам', price: '3 500 ₸ / 7 000 ₸', icon: '🧴', img: '/assets/p-malkham.webp', ih: '100%', fern: '/assets/fern-4.webp', bullets: ['Детский — 100 мл', 'Взрослый — 330 мл', 'Курс 10 дней — 144 000 ₸'], wa: wa('Малхам') }
     ];
     const wd = ['Вс','Пн','Вт','Ср','Чт','Пт','Сб'], mn = ['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
     const dl = []; const d0 = new Date(); for (let i = 0; dl.length < 6 && i < 10; i++) { const d = new Date(d0); d.setDate(d0.getDate() + i); if (d.getDay() !== 0) dl.push(d); }
